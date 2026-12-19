@@ -32,6 +32,8 @@ jobs:
           pip install pandas
 
       - name: Baixar previsoes publicas do hub
+        env:
+          HUB_MALHA_IA_TOKEN: ${{ secrets.HUB_MALHA_IA_TOKEN }}
         run: python scripts/baixar_dados_hub.py
 
       - name: Gerar CSVs canonicos

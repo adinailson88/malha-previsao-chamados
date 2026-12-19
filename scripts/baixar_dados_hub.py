@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -33,8 +34,17 @@ ARQUIVOS = [
 ]
 
 
+def cabecalhos_hub(user_agent: str) -> dict:
+    """Cabecalhos de leitura do hub privado malha-ia (token opcional via HUB_MALHA_IA_TOKEN)."""
+    cab = {"User-Agent": user_agent}
+    token = os.environ.get("HUB_MALHA_IA_TOKEN", "").strip()
+    if token:
+        cab["Authorization"] = f"token {token}"
+    return cab
+
+
 def baixar_json(url: str, timeout: int, tentativas: int = 5) -> object:
-    req = Request(url, headers={"User-Agent": "malha-previsao-chamados/1.0"})
+    req = Request(url, headers=cabecalhos_hub("malha-previsao-chamados/1.0"))
     ultima_excecao: Exception | None = None
     for tentativa in range(1, tentativas + 1):
         try:

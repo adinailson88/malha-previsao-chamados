@@ -26,6 +26,8 @@ jobs:
           python-version: '3.11'
 
       - name: Baixar dados do hub
+        env:
+          HUB_MALHA_IA_TOKEN: ${{ secrets.HUB_MALHA_IA_TOKEN }}
         run: python scripts/baixar_dados_hub.py
 
       - name: Gerar CSVs canonicos

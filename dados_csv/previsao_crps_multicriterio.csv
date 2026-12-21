@@ -1,10 +1,11 @@
-﻿Modelo,RMSE,CRPS,Desvio_CV,Score_Multicriterio,Posição
-Theta,29.058,20.349,12.067,0.3187,1
-Holt-Winters,25.452,14.421,16.861,0.3492,2
-SARIMAX-12,27.632,12.005,16.98,0.3542,3
-GradientBoosting,19.263,30.115,—,0.4,4
-ARIMA,33.869,17.083,13.435,0.4089,5
-Prophet/UC,37.624,19.521,—,0.5628,6
-SARIMAX-6,46.4,18.895,—,0.7141,7
+﻿Modelo,RMSE,CRPS,Desvio_CV,Score_Multicriterio,PosiÃ§Ã£o
+SARIMAX-6,26.311,13.474,â€”,0.1225,1
+LSTM_Forecast,26.464,16.284,â€”,0.1933,2
+SARIMAX-12,26.362,12.407,41.923,0.2038,3
+Holt-Winters,29.424,14.641,35.932,0.3898,4
+ARIMA,29.311,17.587,36.525,0.4525,5
+Prophet/UC,30.782,14.271,â€”,0.4726,6
+Theta,29.318,25.529,28.529,0.5014,7
+GradientBoosting,33.02,26.604,â€”,0.9,8
 ,,,,,
-Vencedor multicritério: Theta (score = 0.3187),Pesos: RMSE=0.5 · CRPS=0.3 · Desvio_CV=0.2,"Score = combinação ponderada normalizada [0,1]; menor é melhor.",RMSE = precisão pontual; CRPS = calibração de incerteza; Desvio_CV = estabilidade.,,
+Vencedor multicritÃ©rio: SARIMAX-6 (score = 0.1225),Pesos: RMSE=0.5 Â· CRPS=0.3 Â· Desvio_CV=0.2,"Score = combinaÃ§Ã£o ponderada normalizada [0,1]; menor Ã© melhor.",RMSE = precisÃ£o pontual; CRPS = calibraÃ§Ã£o de incerteza; Desvio_CV = estabilidade.,,

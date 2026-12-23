@@ -1,11 +1,10 @@
-﻿Modelo,RMSE,CRPS,Desvio_CV,Score_Multicriterio,PosiÃ§Ã£o
-SARIMAX-6,26.311,13.474,â€”,0.1225,1
-LSTM_Forecast,26.464,16.284,â€”,0.1933,2
-SARIMAX-12,26.362,12.407,41.923,0.2038,3
-Holt-Winters,29.424,14.641,35.932,0.3898,4
-ARIMA,29.311,17.587,36.525,0.4525,5
-Prophet/UC,30.782,14.271,â€”,0.4726,6
-Theta,29.318,25.529,28.529,0.5014,7
-GradientBoosting,33.02,26.604,â€”,0.9,8
+﻿Modelo,RMSE,CRPS,Desvio_CV,Score_Multicriterio,Posição
+Holt-Winters,25.452,14.421,16.861,0.3603,1
+Theta,29.058,20.349,12.067,0.3611,2
+GradientBoosting,18.854,28.737,—,0.4,3
+SARIMAX-12,28.006,13.438,16.98,0.4024,4
+ARIMA,33.869,17.083,13.435,0.4591,5
+Prophet/UC,37.586,19.656,—,0.6361,6
+SARIMAX-6,41.469,18.876,—,0.7066,7
 ,,,,,
-Vencedor multicritÃ©rio: SARIMAX-6 (score = 0.1225),Pesos: RMSE=0.5 Â· CRPS=0.3 Â· Desvio_CV=0.2,"Score = combinaÃ§Ã£o ponderada normalizada [0,1]; menor Ã© melhor.",RMSE = precisÃ£o pontual; CRPS = calibraÃ§Ã£o de incerteza; Desvio_CV = estabilidade.,,
+Vencedor multicritério: Holt-Winters (score = 0.3603),Pesos: RMSE=0.5 · CRPS=0.3 · Desvio_CV=0.2,"Score = combinação ponderada normalizada [0,1]; menor é melhor.",RMSE = precisão pontual; CRPS = calibração de incerteza; Desvio_CV = estabilidade.,,
